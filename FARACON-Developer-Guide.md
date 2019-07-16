@@ -2,6 +2,8 @@
 
 The faracon command-line tool can easily be built from source using _maven_. This page describes how to run a local build.
 
+Note that your company needs to be a member of the AUTOSAR organisation. Without being a member, you would not have access to artop.org and therefore it is not possible to use the FARACON tool.
+
 ## 1. Clone the source repository
 
 First of all you need a clone of the [franca_ara_tools](https://github.com/GENIVI/franca_ara_tools) repository on your machine. We assume that _git_ is already installed. On a terminal, cd to a proper location and issue the following command:
@@ -16,7 +18,7 @@ Download _maven_ from the [Apache Maven Project page](https://maven.apache.org/d
 
 ## 3. Configure Artop access
 
-In order to run the build, you need access to the download page at the [Artop website](https://www.artop.org). As an AUTOSAR member, you will easily get the credentials. Use these to login to https://www.artop.org, enter the downloads area and _activate_ the update site `artop-sdk-update-site-4.12`. This activation is necessary to allow the build downloading the artifacts.
+In order to run the build, you need access to the download page at the [Artop website](https://www.artop.org). As an AUTOSAR member, you will easily get the credentials. Use these to login to https://www.artop.org, enter the _Update Sites_ area and _activate_ the update site `artop-sdk-update-site-4.12`. This activation is necessary to allow the build downloading the artifacts.
 
 Second, you have to configure your local maven installation with your Artop credentials. Create a file _~/.m2/settings.xml_ with the following content:
 
