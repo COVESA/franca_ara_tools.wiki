@@ -83,12 +83,11 @@ then either there is something wrong with your credentials or https://www.artop.
 
 ## 5. Find the executables
 
-Go back up to the root folder of your repository clone. If the build was successful, there should be folder
+Go back up to the root folder of your repository clone and move to folder `products/org.genivi.faracon.cli.product`. If the build was successful, there should be the folder
 
-`products/org.genivi.faracon.cli.product/target/products/org.genivi.faracon.cli.product`
+`target/products/org.genivi.faracon.cli.product`
 
-which contains builds for Windows, Linux and MacOS. Choose the appropriate one. You will find an executable named with the prefix `faracon`. 
-
+containing several builds for the platforms Windows, Linux and MacOS. Choose the appropriate one. For each one, you will find an executable named with the prefix `faracon`. 
 
 
 
