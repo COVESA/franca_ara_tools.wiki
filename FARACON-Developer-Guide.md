@@ -1,0 +1,94 @@
+# How to build the command-line tool from source
+
+The faracon command-line tool can easily be built from source using _maven_. This page describes how to run a local build.
+
+## 1. Clone the source repository
+
+First of all you need a clone of the [franca_ara_tools](https://github.com/GENIVI/franca_ara_tools) repository on your machine. We assume that _git_ is already installed. On a terminal, cd to a proper location and issue the following command:
+
+`git clone https://github.com/GENIVI/franca_ara_tools.git`
+
+## 2. Install maven
+
+Download _maven_ from the [Apache Maven Project page](https://maven.apache.org/download.cgi) and install it on your machine. We tested with _maven 3.2_ and _3.5_, probably any _3.x_ version will do. You can check the version with 
+
+`mvn -v`
+
+## 3. Configure Artop access
+
+In order to run the build, you need access to the download page at the [Artop website](https://www.artop.org). As an AUTOSAR member, you will easily get the credentials. Use these to login to https://www.artop.org, enter the downloads area and _activate_ the update site `artop-sdk-update-site-4.12`. This activation is necessary to allow the build downloading the artifacts.
+
+Second, you have to configure your local maven installation with your Artop credentials. Create a file _~/.m2/settings.xml_ with the following content:
+
+```
+<settings xmlns="http://maven.apache.org/SETTINGS/1.1.0"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.1.0 http://maven.apache.org/xsd/settings-1.1.0.xsd">
+
+	<interactiveMode />
+	<usePluginRegistry />
+	<offline />
+	<proxies />
+
+	<servers>
+		<server>
+			<id>https://www.artop.org/containers/artop-sdk-update-site-4.12</id>
+			<username>YOUR_ARTOP_USERNAME</username>
+			<password>YOUR_ARTOP_PASSWORD</password>
+		</server>
+	</servers>
+
+	<profiles />
+	<activeProfiles />
+	<pluginGroups />
+</settings>
+```
+
+Remember to replace your credentials (username/password).
+
+## 4. Run the build
+
+Enter the folder created by the _git_ command executed during step 1, which should be named `franca_ara_tools`. From there, mov to folder `releng/org.genivi.faracon.parent`. In that folder, run the maven build with the following command:
+
+`mvn clean install -Pwith-artop`
+
+After a couple of minutes, the output of a successful build should look like this:
+
+```
+[INFO] Franca ARA Converter .............................. SUCCESS [  1.506 s]
+[INFO] org.genivi.faracon.targetplatform ................. SUCCESS [  0.137 s]
+[INFO] org.genivi.faracon ................................ SUCCESS [ 10.746 s]
+[INFO] org.genivi.faracon.console ........................ SUCCESS [  0.510 s]
+[INFO] org.genivi.faracon.cli ............................ SUCCESS [  0.573 s]
+[INFO] org.genivi.faracon.tests .......................... SUCCESS [ 14.162 s]
+[INFO] org.genivi.faracon.feature ........................ SUCCESS [  0.079 s]
+[INFO] org.genivi.faracon.console.franca.feature ......... SUCCESS [  0.367 s]
+[INFO] org.genivi.faracon.console.feature ................ SUCCESS [  0.103 s]
+[INFO] org.genivi.faracon.cli.feature .................... SUCCESS [  0.065 s]
+[INFO] org.genivi.faracon.cli.product .................... SUCCESS [ 21.442 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 01:06 min
+[INFO] Finished at: 2019-07-16T09:20:51+01:00
+[INFO] Final Memory: 127M/1426M
+[INFO] ------------------------------------------------------------------------
+```
+
+If you instead get a message like this
+
+`Authentication failed for https://www.artop.org/containers/artop-sdk-update-site-4.12`
+
+then either there is something wrong with your credentials or https://www.artop.org is down (which happens quite often).
+
+## 5. Find the executables
+
+Go back up to the root folder of your repository clone. If the build was successful, there should be folder
+
+`products/org.genivi.faracon.cli.product/target/products/org.genivi.faracon.cli.product`
+
+which contains builds for Windows, Linux and MacOS. Choose the appropriate one. You will find an executable named with the prefix `faracon`. 
+
+
+
+
