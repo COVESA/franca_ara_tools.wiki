@@ -34,7 +34,7 @@ Second, you have to configure your local maven installation with your Artop cred
 
 	<servers>
 		<server>
-			<id>https://www.artop.org/containers/artop-sdk-update-site-4.12</id>
+			<id>artop</id>
 			<username>YOUR_ARTOP_USERNAME</username>
 			<password>YOUR_ARTOP_PASSWORD</password>
 		</server>
