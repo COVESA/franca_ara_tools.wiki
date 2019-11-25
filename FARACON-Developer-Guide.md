@@ -48,6 +48,11 @@ Second, you have to configure your local maven installation with your Artop cred
 
 Remember to replace your credentials (username/password).
 
+To work off-line with Maven, you need a local Maven repository which has all the needed artifacts. Maven automatically downloads them when you are building without the --offline switch. If you have a machine without Internet access, you can still build franca_ara_tools in the following way:
+- Build the on a machine with Internet access.
+- Copy the local Maven repository ~/.m2/repository/ from the on-line machine to the off-line machine.
+- Build the project with --offline.
+
 ## 4. Run the build
 
 Enter the folder created by the _git_ command executed during step 1, which should be named `franca_ara_tools`. From there, mov to folder `releng/org.genivi.faracon.parent`. In that folder, run the maven build with the following command:
