@@ -1,0 +1,1 @@
+# How to use the faracon tool from command line
