@@ -1,5 +1,3 @@
-# Why FARACON ?
-
 FARACON is a tool that uses model-to-model transformation to achieve a compatible code generation on both sides of ARA::COM (the communication layer of AUTOSAR Adaptive) and Franca IDL (an IDL used - among the others - by CommonAPI).
 
 When combined with CommonAPI bindings and ARA::COM runtime, this achieves a runtime translation between ECUs. The alternative to this would is a manual translation that is not only tedious, but prone to human errors.
