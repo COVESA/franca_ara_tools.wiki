@@ -8,9 +8,9 @@ This wiki will grow over time and provide information on:
 - [[How to install the faracon tool in an existing Eclipse instance|How-to-install-the-faracon-tool-in-an-existing-Eclipse-instance]]
 - [[How to use the tool within Eclipse|how-to-use-the-tool-in-eclipse]]
 
-## What is FARACON
-
 Do you see any important topic that is not covered in the wiki? [Open an issue](https://github.com/GENIVI/franca_ara_tools/issues/new) and let us know!
+
+## What is FARACON
 
 FARACON is a tool that uses model-to-model transformation to achieve a compatible code generation on both sides of ARA::COM (the communication layer of AUTOSAR Adaptive) and Franca IDL (an IDL used - among the others - by CommonAPI).
 
