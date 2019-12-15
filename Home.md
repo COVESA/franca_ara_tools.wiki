@@ -1,4 +1,14 @@
-Welcome to the FARACON wiki!
+# Welcome to the FARACON wiki!
+
+FARACON is a tool that uses model-to-model transformation to achieve a compatible code generation on both sides of ARA::COM (the communication layer of AUTOSAR Adaptive) and Franca IDL (an IDL used - among the others - by CommonAPI).
+
+When combined with CommonAPI bindings and ARA::COM runtime, this achieves a runtime translation between ECUs.
+
+The possibility to enable interoperability between eterogeneous systems using model-to-model transformation methods can improve software quality and reduce development time and engineering costs. 
+
+![](https://at.projects.genivi.org/wiki/download/attachments/34963492/FARACON.png?version=1&modificationDate=1574775527000&api=v2)
+
+A clear advantage of following this approach is that there is no need to define the same interface twice in Franca IDL and AUTOSAR ARXML. This reduces errors coming from manual maintaining the service interfaces by having only one source of origin.
 
 This wiki will grow over time and provide information on:
 
