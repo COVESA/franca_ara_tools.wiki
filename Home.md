@@ -18,4 +18,4 @@ This wiki will grow over time and provide information on:
 - How to install the faracon tool in an existing Eclipse instance
 - [[How to use the tool within Eclipse|how-to-use-the-tool-in-eclipse]]
 
-Do you see any important topic that is not covered in the wiki? Open an issue and let us know! :)
+Do you see any important topic that is not covered in the wiki? [Open an issue](https://github.com/GENIVI/franca_ara_tools/issues/new) and let us know! :)
