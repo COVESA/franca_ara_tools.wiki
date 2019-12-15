@@ -13,8 +13,9 @@ A clear advantage of following this approach is that there is no need to define 
 This wiki will grow over time and provide information on:
 
 - [What is the goal of the faracon tool](https://github.com/GENIVI/franca_ara_tools/wiki/Goal-of-FARACON-tool)
-- How to use the faracon tool
 - [How to build the command-line tool from source](https://github.com/GENIVI/franca_ara_tools/wiki/FARACON-Developer-Guide#how-to-build-the-command-line-tool-from-source)
+- How to use the faracon tool from command line
 - How to install the faracon tool in an existing Eclipse instance
 - [[How to use the tool within Eclipse|how-to-use-the-tool-in-eclipse]]
-- ... and much more
+
+Do you see any important topic that is not covered in the wiki? Open an issue and let us know! :)
