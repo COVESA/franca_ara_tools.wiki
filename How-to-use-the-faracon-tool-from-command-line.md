@@ -1,21 +1,56 @@
 # Set up the command line environment in GNU/Linux
 
-After having installed FARACON, the directory TODO may be copied in any place of the filesystem where it seems more appropriate to be. Let's suppose we use $HOME/FARACON.
+After having installed FARACON, the directory for the specific build (e.g. linux x86_64) may be copied in any place of the filesystem where it seems more appropriate to be. Let's suppose we use ```$HOME/faracon```.
 
-cp ....
+```cp -a franca_ara_tools/products/org.genivi.faracon.cli.product/target/products/org.genivi.faracon.cli.product/linux/gtk/x86_64 $HOME/faracon```
 
 In order to ease the usage of FARACON, the $PATH environment variable can be set in order to launch the tool without having to specify the absolute path of the executable:
 
-export PATH=$PATH:$HOME/FARACON/bin
+```export PATH=$PATH:$HOME/faracon```
 
-In order this change to be permanent, the previous line can be added to $HOME/.bashrc if you are using bash, $HOME/.shrc if you are using sh. For other shells, please check the shell's documentation.
+In order this change to be permanent, the previous line can be added to ```$HOME/.bashrc``` if you are using bash, ```$HOME/.shrc``` if you are using sh. For other shells, please check the shell's documentation.
 
 # Command Line options
 
-faracon --help will print the following output
+```faracon-linux-x86_64 --help``` will print the following output:
 
-output
+```
+Command: Console Help
+Command: Franca ARA Converter
+usage: faracon [-a <arg>] [-c] [-ca] [-d <arg>] [-e] [-f <arg>] [-i <arg>] [-L
+       <arg>] [-l <arg>]
+ -a,--ara-to-franca <arg>       Arxml file that will be converted to .fidl or
+                                directory what will be recursively scanned for
+                                .arxml files and each one of them will be
+                                converted to corresponding fidl ones.
+ -c,--continue-on-errors        Do not stop the tool execution when an error
+                                occurs.
+ -ca,--check-arxml-files-only   Checks the provided ARXML files.
+ -d,--dest <arg>                Output directory for the generated files.
+ -e,--warnings-as-errors        Treat warnings as errors.
+ -f,--franca-to-ara <arg>       Franca file that will be converted to arxml or
+                                directory what will be recursively scanned for
+                                fidl files and each one of them will be
+                                converted to corresponding arxml ones.
+ -i,--include <arg>             Additions to classpath.
+ -L,--license <arg>             The file path to the license text that will be
+                                added to each generated file.
+ -l,--log-level <arg>           The log level (quiet or verbose).
 
-Examples:
+Command: Console Help
+usage: faracon -h
+ -h,--help   Print out options of the tool.
 
-TODO
+Command: Version Information
+usage: faracon -v
+ -v,--version   Show version number of the tool.
+```
+
+## Examples:
+
+Convert all the fidl files in ```/path/to/fidls``` storing the output in ```/path/to/output```, with a verbose logging level and continuing to translate the next fidls if an error happen:
+
+```faracon-linux-x86_64 -f /path/to/fidls/ -d /path/to/output/ -l verbose -c``` 
+
+
+
