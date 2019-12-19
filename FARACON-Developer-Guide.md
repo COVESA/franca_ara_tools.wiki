@@ -48,6 +48,42 @@ Second, you have to configure your local maven installation with your Artop cred
 
 Remember to replace your credentials (username/password).
 
+
+### 3.1 Configure a proxy
+
+When using maven behind a proxy, remember to configure the ```<proxies>``` element in ```settings.xml```.
+This is an example for a typical corporate proxy. 
+
+```
+<settings>
+    ...
+        <proxies>
+               <proxy>
+                        <id>http-proxy</id>
+                        <active>true</active>
+                        <protocol>http</protocol>
+                        <host>PROXY-IP-ADDRESS</host>
+                        <port>PROXY-PORT</port>
+                        <username>YOUR-USERNAME</username>
+                        <password>YOUR-PASSWORD</password>
+                        <nonProxyHosts>127.0.0.*|10.*.*.*|OTHER_LOCAL_HOSTS_HERE</nonProxyHosts>
+                </proxy>
+                <proxy>
+                        <id>https-proxy</id>
+                        <active>true</active>
+                        <protocol>https</protocol>
+                        <host>PROXY-IP-ADDRESS</host>
+                        <port>PROXY-PORT</port>
+                        <username>YOUR-USERNAME</username>
+                        <password>YOUR-PASSWORD</password>
+                        <nonProxyHosts>127.0.0.*|10.*.*.*|OTHER_LOCAL_HOSTS_HERE</nonProxyHosts>
+                </proxy>
+        </proxies>
+    ...
+</settings>
+
+```
+
 ## 4. Run the build
 
 Enter the folder created by the _git_ command executed during step 1, which should be named `franca_ara_tools`. From there, mov to folder `releng/org.genivi.faracon.parent`. In that folder, run the maven build with the following command:
