@@ -90,6 +90,8 @@ Enter the folder created by the _git_ command executed during step 1, which shou
 
 `mvn clean install -Pwith-artop`
 
+Note that the build currently needs Java 8, you can check this with `java -version`. If the Java version is different, install Java 8 and set `JAVA_HOME` accordingly before running the `mvn` command.
+
 After a couple of minutes, the output of a successful build should look like this:
 
 ```
