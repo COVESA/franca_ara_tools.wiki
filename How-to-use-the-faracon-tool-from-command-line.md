@@ -26,6 +26,8 @@ usage: faracon [-a <arg>] [-c] [-ca] [-d <arg>] [-e] [-f <arg>] [-i <arg>] [-L
  -c,--continue-on-errors        Do not stop the tool execution when an error
                                 occurs.
  -ca,--check-arxml-files-only   Checks the provided ARXML files.
+ -conf,--f2aconfig <arg>        Supply configuration file for command line
+                                related to Franca-to-arxml generation.
  -d,--dest <arg>                Output directory for the generated files.
  -e,--warnings-as-errors        Treat warnings as errors.
  -f,--franca-to-ara <arg>       Franca file that will be converted to arxml or
