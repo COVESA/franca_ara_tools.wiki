@@ -57,5 +57,40 @@ Convert all the fidl files in ```/path/to/fidls``` storing the output in ```/pat
 
 ```faracon-linux-x86_64 -f /path/to/fidls/ -d /path/to/output/ -l verbose -c``` 
 
+# Detailed Configuration File
+
+The `-conf` option allows to specify a configuration file with detailed options for the Franca-to-arxml transformation. The configuration file has the well-known `key=value` format. The following example file shows the available options and their respective defaults.
+
+```
+# general
+IsAdminDataLanguageGenerationNeeded=false
+IsAnnotationGenerationNeeded=true
+
+# service interfaces
+IsOptionalFalseGenerationNeeded=false
+IsAlwaysFireAndForgetGenerationNeeded=false
+
+# application data types
+IsADTsGenerationNeeded=false
+IsStoringADTsLocallyNeeded=true
+ADTPrefix=
+
+# implementation data types
+IDTPrefix=
+IsReplacingIDTPrimitiveTypeDefsNeeded=false
+IsStoringIDTsLocallyNeeded=true
+IsAlwaysIDTArrayGenerationNeeded=false
+CompuMethodPrefix=
+IsStringAsArrayGenerationNeeded=false
+UseSizeAndPayloadStructs=false
+AvoidTypeReferences=false
+SkipCompoundTypeReferences=true
+
+# deployment
+IsDeploymentGenerationNeeded=false
+IsStoringDeploymentLocallyNeeded=true
+IsSeparateDeploymentFileCreationNeeded=false
+```
+
 
 
