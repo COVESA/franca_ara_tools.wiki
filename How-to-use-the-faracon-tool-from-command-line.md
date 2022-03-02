@@ -48,6 +48,9 @@ usage: faracon -v
  -v,--version   Show version number of the tool.
 ```
 
+Note: All paths given as command line arguments should be either absolute paths or relative to the folder where the
+faracon executable resides.
+
 ## Examples:
 
 Convert all the fidl files in ```/path/to/fidls``` storing the output in ```/path/to/output```, with a verbose logging level and continuing to translate the next fidls if an error happen:
