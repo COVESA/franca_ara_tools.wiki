@@ -16,7 +16,7 @@ FARACON is a tool that uses model-to-model transformation to achieve a compatibl
 
 When combined with CommonAPI bindings and ARA::COM runtime, this achieves a runtime translation between ECUs.
 
-The possibility to enable interoperability between eterogeneous systems using model-to-model transformation methods can improve software quality and reduce development time and engineering costs. 
+The possibility to enable interoperability between heterogeneous systems using model-to-model transformation methods can improve software quality and reduce development time and engineering costs. 
 
 ![](https://at.projects.genivi.org/wiki/download/attachments/34963492/FARACON.png?version=1&modificationDate=1574775527000&api=v2)
 
