@@ -4,7 +4,7 @@ When combined with CommonAPI bindings and ARA::COM runtime, this achieves a runt
 
 Using such a tool makes it possible to have a specification in a single format (we propose Franca IDL for this), and yet to use the full advantage of both technologies on both sides of the communication.
 
-The possibility to enable interoperability between eterogeneous systems using model-to-model transformation methods can improve software quality and reduce development time and engineering costs. 
+The possibility to enable interoperability between heterogeneous systems using model-to-model transformation methods can improve software quality and reduce development time and engineering costs. 
 
 The FARACON tool implements transformations from Adaptive AUTOSAR models to Franca IDL and vice versa. These transformations can be used as part of [any current Eclipse IDE](https://github.com/GENIVI/franca_ara_tools/blob/master/docu/EclipseUiIntegration.mp4). For build automation and Continuous Integration (CI) it is also useful to deploy the transformations as a command-line tool. 
 
@@ -15,3 +15,8 @@ The following diagram shows how the transformation tooling interacts with the co
 ![](https://at.projects.genivi.org/wiki/download/attachments/34963492/FARACON.png?version=1&modificationDate=1574775527000&api=v2)
 
 A clear advantage of following this approach is that there is no need to define the same interface twice in Franca IDL and AUTOSAR ARXML. This reduces errors coming from manual maintaining the service interfaces by having only one source of origin.
+
+In 2022, FARACON has been extended in order to support the following additional features:
+* optional generation of _Application Data Types_ for the Franca-2-ARA transformation
+* optional transformation of SOME/IP deployment properties for the Franca-2-ARA transformation
+* a properties file which allows fine-grained control of the Franca-2-ARA transformation
