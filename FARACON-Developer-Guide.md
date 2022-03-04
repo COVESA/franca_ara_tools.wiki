@@ -117,7 +117,7 @@ After a couple of minutes, the output of a successful build should look like thi
 
 If you instead get a message like this
 
-`Authentication failed for https://www.artop.org/containers/artop-sdk-update-site-4.12`
+`Authentication failed for https://www.artop.org/containers/artop-sdk-update-site-4.12.1`
 
 then either there is something wrong with your credentials or https://www.artop.org is down (which happens quite often).
 
